@@ -8,3 +8,5 @@
 20250920	22:34:51 	 fb072314-00ce-48bc-b877-80ae0a772b19 	 GET	 undefined	 /dave
 20250920	22:34:51 	 e84b7d22-471d-49de-b0bd-1062f82bc403 	 GET	 undefined	 /css/style.css
 20250920	22:34:51 	 a4f4999c-241c-4327-8e5e-3309d48fd7bd 	 GET	 undefined	 /.well-known/appspecific/com.chrome.devtools.json
+20251009	00:34:43 	 f1810411-fb78-4a02-9dd0-b635f08c4d1b 	 GET	 undefined	 /
+20251009	00:34:43 	 e5bf302d-b91c-4536-9517-a9a8120e4cf0 	 GET	 undefined	 /favicon.ico
